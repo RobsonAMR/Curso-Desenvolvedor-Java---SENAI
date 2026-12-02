@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="br.com.calculadora.Controller"
+      alignment="CENTER"
+      fillWidth="true"
+      spacing="6"
+      styleClass="calculadora">
+
+    <padding>
+        <Insets top="12" right="20" bottom="12" left="20"/>
+    </padding>
+
+    <!-- CABEÇALHO -->
+    <VBox alignment="CENTER" spacing="2">
+
+        <Label text="CALCULADORA"
+               styleClass="identificacao"/>
+
+        <Label text="OPERACIONAL"
+               styleClass="titulo"/>
+
+    </VBox>
+
+    <!-- VISOR -->
+    <VBox spacing="5"
+          styleClass="painel-visor"
+          maxWidth="Infinity"
+          maxHeight="Infinity"
+          VBox.vgrow="ALWAYS">
+
+        <Label fx:id="historico"
+               text=""
+               maxWidth="Infinity"
+               alignment="CENTER_RIGHT"
+               styleClass="historico"/>
+
+        <Label fx:id="visor"
+               text="0"
+               maxWidth="Infinity"
+               maxHeight="Infinity"
+               VBox.vgrow="ALWAYS"
+               alignment="CENTER_RIGHT"
+               styleClass="visor"/>
+
+    </VBox>
+
+    <!-- SELETOR DE MODO -->
+    <Button fx:id="btnModo"
+            text="MODO CIENTÍFICO"
+            onAction="#alternarModo"
+            maxWidth="Infinity"
+            styleClass="btn-modo"/>
+
+    <!-- HISTÓRICO -->
+    <Button text="HISTÓRICO DE CÁLCULOS"
+            onAction="#abrirHistorico"
+            maxWidth="Infinity"
+            styleClass="btn-historico"/>
+
+    <!-- PAINEL CIENTÍFICO -->
+    <VBox fx:id="painelCientifico"
+          spacing="6"
+          alignment="CENTER"
+          fillWidth="true"
+          visible="false"
+          managed="false"
+          maxWidth="Infinity"
+          maxHeight="Infinity"
+          VBox.vgrow="ALWAYS">
+
+        <Label text="FUNÇÕES CIENTÍFICAS • DEG"
+               styleClass="titulo-cientifico"/>
+
+        <!-- Primeira linha científica -->
+        <HBox spacing="8"
+              alignment="CENTER"
+              VBox.vgrow="ALWAYS">
+
+            <Button text="sin"
+                    onAction="#operacaoCientifica"
+                    styleClass="cientifico"
+                    HBox.hgrow="ALWAYS"/>
+
+            <Button text="cos"
+                    onAction="#operacaoCientifica"
+                    styleClass="cientifico"
+                    HBox.hgrow="ALWAYS"/>
+
+            <Button text="tan"
+                    onAction="#operacaoCientifica"
+                    styleClass="cientifico"
+                    HBox.hgrow="ALWAYS"/>
+
+            <Button text="π"
+                    onAction="#operacaoCientifica"
+                    styleClass="cientifico"
+                    HBox.hgrow="ALWAYS"/>
+
+        </HBox>
+
+        <!-- Segunda linha científica -->
+        <HBox spacing="8"
+              alignment="CENTER"
+              VBox.vgrow="ALWAYS">
+
+            <Button text="log"
+                    onAction="#operacaoCientifica"
+                    styleClass="cientifico"
+                    HBox.hgrow="ALWAYS"/>
+
+            <Button text="ln"
+                    onAction="#operacaoCientifica"
+                    styleClass="cientifico"
+                    HBox.hgrow="ALWAYS"/>
+
+            <Button text="√x"
+                    onAction="#operacaoCientifica"
+                    styleClass="cientifico"
+                    HBox.hgrow="ALWAYS"/>
+
+            <Button text="x²"
+                    onAction="#operacaoCientifica"
+                    styleClass="cientifico"
+                    HBox.hgrow="ALWAYS"/>
+
+        </HBox>
+
+        <!-- Terceira linha científica -->
+        <HBox spacing="8"
+              alignment="CENTER"
+              VBox.vgrow="ALWAYS">
+
+            <Button text="^"
+                    onAction="#selecionarOperacao"
+                    styleClass="cientifico"
+                    HBox.hgrow="ALWAYS"/>
+
+            <Button text="x!"
+                    onAction="#operacaoCientifica"
+                    styleClass="cientifico"
+                    HBox.hgrow="ALWAYS"/>
+
+            <Button text="1/x"
+                    onAction="#operacaoCientifica"
+                    styleClass="cientifico"
+                    HBox.hgrow="ALWAYS"/>
+
+            <Button text="e"
+                    onAction="#operacaoCientifica"
+                    styleClass="cientifico"
+                    HBox.hgrow="ALWAYS"/>
+
+        </HBox>
+
+    </VBox>
+
+    <!-- PRIMEIRA LINHA -->
+    <HBox spacing="8"
+          alignment="CENTER"
+          VBox.vgrow="ALWAYS">
+
+        <Button text="C"
+                onAction="#limpar"
+                styleClass="funcao"
+                HBox.hgrow="ALWAYS"/>
+
+        <Button text="±"
+                onAction="#inverterSinal"
+                styleClass="funcao"
+                HBox.hgrow="ALWAYS"/>
+
+        <Button text="\%"
+                onAction="#porcentagem"
+                styleClass="funcao"
+                HBox.hgrow="ALWAYS"/>
+
+        <Button text="÷"
+                onAction="#selecionarOperacao"
+                styleClass="operador"
+                HBox.hgrow="ALWAYS"/>
+
+    </HBox>
+
+    <!-- SEGUNDA LINHA -->
+    <HBox spacing="8"
+          alignment="CENTER"
+          VBox.vgrow="ALWAYS">
+
+        <Button text="7"
+                onAction="#digitarNumero"
+                HBox.hgrow="ALWAYS"/>
+
+        <Button text="8"
+                onAction="#digitarNumero"
+                HBox.hgrow="ALWAYS"/>
+
+        <Button text="9"
+                onAction="#digitarNumero"
+                HBox.hgrow="ALWAYS"/>
+
+        <Button text="×"
+                onAction="#selecionarOperacao"
+                styleClass="operador"
+                HBox.hgrow="ALWAYS"/>
+
+    </HBox>
+
+    <!-- TERCEIRA LINHA -->
+    <HBox spacing="8"
+          alignment="CENTER"
+          VBox.vgrow="ALWAYS">
+
+        <Button text="4"
+                onAction="#digitarNumero"
+                HBox.hgrow="ALWAYS"/>
+
+        <Button text="5"
+                onAction="#digitarNumero"
+                HBox.hgrow="ALWAYS"/>
+
+        <Button text="6"
+                onAction="#digitarNumero"
+                HBox.hgrow="ALWAYS"/>
+
+        <Button text="−"
+                onAction="#selecionarOperacao"
+                styleClass="operador"
+                HBox.hgrow="ALWAYS"/>
+
+    </HBox>
+
+    <!-- QUARTA LINHA -->
+    <HBox spacing="8"
+          alignment="CENTER"
+          VBox.vgrow="ALWAYS">
+
+        <Button text="1"
+                onAction="#digitarNumero"
+                HBox.hgrow="ALWAYS"/>
+
+        <Button text="2"
+                onAction="#digitarNumero"
+                HBox.hgrow="ALWAYS"/>
+
+        <Button text="3"
+                onAction="#digitarNumero"
+                HBox.hgrow="ALWAYS"/>
+
+        <Button text="+"
+                onAction="#selecionarOperacao"
+                styleClass="operador"
+                HBox.hgrow="ALWAYS"/>
+
+    </HBox>
+
+    <!-- QUINTA LINHA -->
+    <HBox spacing="8"
+          alignment="CENTER"
+          VBox.vgrow="ALWAYS">
+
+        <Button text="⌫"
+                onAction="#apagar"
+                styleClass="funcao"
+                HBox.hgrow="ALWAYS"/>
+
+        <Button text="0"
+                onAction="#digitarNumero"
+                HBox.hgrow="ALWAYS"/>
+
+        <Button text="."
+                onAction="#digitarDecimal"
+                HBox.hgrow="ALWAYS"/>
+
+        <Button text="="
+                onAction="#calcular"
+                styleClass="igual"
+                HBox.hgrow="ALWAYS"/>
+
+    </HBox>
+
+    <!-- RODAPÉ -->
+    <VBox alignment="CENTER" spacing="3">
+
+        <Label text="SEGURANÇA • PRECISÃO • TECNOLOGIA"
+               styleClass="rodape"/>
+
+        <Label text="Desenvolvido por Robson Almeida"
+               styleClass="creditos"/>
+
+    </VBox>
+
+</VBox>

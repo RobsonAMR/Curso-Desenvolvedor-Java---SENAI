@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ProgressBar?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.Region?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="br.com.calculadora.SplashController"
+      fx:id="painelSplash"
+      alignment="CENTER"
+      spacing="10"
+      prefWidth="500"
+      prefHeight="380"
+      styleClass="splash">
+
+    <padding>
+        <Insets top="25" right="30" bottom="25" left="30"/>
+    </padding>
+
+
+
+    <ImageView fitWidth="85"
+               fitHeight="85"
+               preserveRatio="true"
+               smooth="true">
+
+        <image>
+            <Image url="@icone.png"/>
+        </image>
+
+    </ImageView>
+
+
+
+    <Label text="CALCULADORA"
+           styleClass="splash-titulo"/>
+
+    <Label text="OPERACIONAL"
+           styleClass="splash-subtitulo"/>
+
+    <Label text="STANDARD &amp; SCIENTIFIC EDITION"
+           styleClass="splash-edicao"/>
+
+
+
+    <Region VBox.vgrow="ALWAYS"/>
+
+
+
+    <ProgressBar fx:id="barraProgresso"
+                 progress="0.0"
+                 prefWidth="360"
+                 maxWidth="360"
+                 styleClass="splash-progresso"/>
+
+    <!-- STATUS DO CARREGAMENTO -->
+
+    <Label fx:id="lblStatus"
+           text="Inicializando sistema..."
+           styleClass="splash-status"/>
+
+
+    <Label fx:id="lblPorcentagem"
+           text="0%"
+           styleClass="splash-porcentagem"/>
+
+    <Region VBox.vgrow="ALWAYS"/>
+
+
+
+    <Label text="SEGURANÇA • PRECISÃO • TECNOLOGIA"
+           styleClass="splash-rodape"/>
+
+    <Label text="Desenvolvido por Robson Almeida"
+           styleClass="splash-creditos"/>
+
+    <Label text="Versão 1.0.0"
+           styleClass="splash-versao"/>
+
+</VBox>

@@ -1,0 +1,51 @@
+
+# Arquivos compilados Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven
+target/
+
+# Instaladores compilados
+*.exe
+*.msi
+*.wixobj
+*.wixpdb
+
+# Arquivos temporários
+*.tmp
+*.log
+*.bak
+*.swp
+
+# Arquivos de configuração das IDEs
+.vscode/
+.idea/
+*.iml
+.settings/
+.classpath
+.project
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Documentos e backups
+*.docx
+backup/
+backups/
+
+# Dados locais e configurações privadas
+historico.txt
+.env
+.env.local
+
+# Recursos duplicados do instalador
+instalador-recursos-final/
+
+# Recursos intermediários da Calculadora Operacional
+icone-corrigido.ico
+dialog-original.bmp

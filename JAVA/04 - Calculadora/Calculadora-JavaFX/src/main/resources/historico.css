@@ -1,0 +1,125 @@
+.painel-historico {
+    -fx-background-color: linear-gradient(
+        to bottom, #172d4d, #0b1527
+    );
+    -fx-font-family: "Segoe UI";
+    -fx-border-color: #f4c430;
+    -fx-border-width: 4px 0 4px 0;
+}
+
+.titulo-historico {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f4c430;
+}
+
+
+.subtitulo {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #c1cddd;
+}
+
+
+.lista-historico {
+    -fx-background-color: #080f1e;
+    -fx-background-radius: 8px;
+    -fx-border-color: #c5a332;
+    -fx-border-radius: 8px;
+    -fx-padding: 6px;
+}
+
+
+.lista-historico .list-cell {
+    -fx-background-color: #142743;
+    -fx-text-fill: #ffffff;
+    -fx-font-family: "Consolas";
+    -fx-font-size: 12px;
+    -fx-padding: 14px 8px;
+    -fx-border-color: transparent transparent #344b6b transparent;
+}
+
+
+.lista-historico .list-cell:odd {
+    -fx-background-color: #192c47;
+}
+
+
+.lista-historico .list-cell:filled:selected {
+    -fx-background-color: #f4c430;
+    -fx-text-fill: #101e35;
+}
+
+
+.lista-historico .list-cell:filled:hover {
+    -fx-background-color: #34567f;
+    -fx-text-fill: #ffffff;
+}
+
+.lista-historico .list-cell:empty {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+
+.lista-historico .placeholder .label {
+    -fx-text-fill: #8496b0;
+}
+
+
+.button {
+    -fx-background-radius: 6px;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-min-height: 40px;
+    -fx-cursor: hand;
+}
+
+
+
+.exportar {
+    -fx-background-color: #244b7a;
+    -fx-text-fill: #ffffff;
+    -fx-pref-width: 200px;
+}
+
+.exportar:hover {
+    -fx-background-color: #34649a;
+}
+
+.exportar:pressed {
+    -fx-background-color: #193a60;
+}
+
+.copiar {
+    -fx-background-color: #f4c430;
+    -fx-text-fill: #101e35;
+    -fx-pref-width: 200px;
+}
+
+.copiar:hover {
+    -fx-background-color: #ffe16b;
+}
+
+
+.excluir {
+    -fx-background-color: #873a3a;
+    -fx-text-fill: #ffffff;
+}
+
+.excluir:hover {
+    -fx-background-color: #ad4848;
+}
+
+
+.rodape {
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #c1cddd;
+}
+
+
+.creditos {
+    -fx-font-size: 10px;
+    -fx-text-fill: #8496b0;
+}

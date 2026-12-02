@@ -1,0 +1,289 @@
+
+.calculadora {
+    -fx-background-color: linear-gradient(
+        to bottom, #172d4d, #0b1527
+    );
+    -fx-font-family: "Segoe UI";
+    -fx-border-color: #f4c430;
+    -fx-border-width: 4px 0 4px 0;
+    -fx-spacing: 6px;
+    -fx-padding: 12px 20px;
+}
+
+
+
+
+.identificacao {
+    -fx-font-size: 27px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f4c430;
+}
+
+.titulo {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f4c430;
+}
+
+
+
+
+.painel-visor {
+    -fx-background-color: #080f1e;
+    -fx-background-radius: 8px;
+    -fx-border-color: #c5a332;
+    -fx-border-radius: 8px;
+    -fx-border-width: 1.5px;
+
+    -fx-padding: 8px 12px;
+
+    -fx-min-height: 75px;
+    -fx-pref-height: 90px;
+    -fx-max-height: Infinity;
+    -fx-max-width: Infinity;
+
+    -fx-effect: dropshadow(
+        gaussian, #00000066, 10, 0, 0, 3
+    );
+}
+
+.historico {
+    -fx-font-family: "Consolas";
+    -fx-font-size: 12px;
+    -fx-text-fill: #9baec8;
+}
+
+.visor {
+    -fx-font-family: "Consolas";
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f4c430;
+}
+
+
+
+.button {
+    -fx-background-color: linear-gradient(
+        to bottom, #253e60, #192c47
+    );
+
+    -fx-background-radius: 6px;
+    -fx-border-color: #3c5271;
+    -fx-border-radius: 6px;
+    -fx-border-width: 1px;
+
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 19px;
+    -fx-font-weight: bold;
+
+    -fx-min-width: 45px;
+    -fx-pref-width: 72px;
+    -fx-max-width: Infinity;
+
+    -fx-min-height: 32px;
+    -fx-pref-height: 40px;
+    -fx-max-height: Infinity;
+
+    -fx-padding: 3px 5px;
+    -fx-cursor: hand;
+
+    -fx-effect: dropshadow(
+        gaussian, #00000044, 4, 0, 0, 2
+    );
+}
+
+
+.button:hover {
+    -fx-background-color: #34567f;
+    -fx-border-color: #f4c430;
+}
+
+
+.button:pressed {
+    -fx-background-color: #101e35;
+    -fx-scale-x: 0.95;
+    -fx-scale-y: 0.95;
+}
+
+/* Botão selecionado pelo teclado */
+.button:focused {
+    -fx-border-color: #f4c430;
+}
+
+
+
+
+.button.funcao {
+    -fx-background-color: #34435b;
+    -fx-text-fill: #ffffff;
+}
+
+.button.funcao:hover {
+    -fx-background-color: #465a76;
+}
+
+.button.funcao:pressed {
+    -fx-background-color: #26354b;
+}
+
+
+
+
+#btnLimpar {
+    -fx-background-color: #873a3a;
+    -fx-border-color: #b35a5a;
+}
+
+#btnLimpar:hover {
+    -fx-background-color: #ad4848;
+}
+
+#btnLimpar:pressed {
+    -fx-background-color: #652929;
+}
+
+
+
+.button.operador {
+    -fx-background-color: #244b7a;
+    -fx-border-color: #416a9c;
+    -fx-text-fill: #f4c430;
+}
+
+.button.operador:hover {
+    -fx-background-color: #34649a;
+    -fx-border-color: #f4c430;
+}
+
+.button.operador:pressed {
+    -fx-background-color: #193a60;
+}
+
+
+
+
+.button.igual {
+    -fx-background-color: linear-gradient(
+        to bottom, #ffda55, #e5b51e
+    );
+
+    -fx-border-color: #ffe58a;
+    -fx-text-fill: #101e35;
+    -fx-font-weight: bold;
+}
+
+.button.igual:hover {
+    -fx-background-color: #ffe16b;
+}
+
+.button.igual:pressed {
+    -fx-background-color: #cda11b;
+}
+
+
+
+
+.button.btn-historico {
+    -fx-background-color: #142743;
+    -fx-border-color: #f4c430;
+    -fx-text-fill: #f4c430;
+
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+
+    -fx-min-width: 0px;
+    -fx-pref-width: 320px;
+    -fx-max-width: Infinity;
+
+    -fx-min-height: 28px;
+    -fx-pref-height: 30px;
+    -fx-max-height: 36px;
+}
+
+.button.btn-historico:hover {
+    -fx-background-color: #f4c430;
+    -fx-text-fill: #101e35;
+}
+
+.button.btn-historico:pressed {
+    -fx-background-color: #c5a332;
+    -fx-text-fill: #101e35;
+}
+
+
+
+
+.button.btn-modo {
+    -fx-background-color: #f4c430;
+    -fx-border-color: #ffe58a;
+    -fx-text-fill: #101e35;
+
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+
+    -fx-min-width: 0px;
+    -fx-pref-width: 320px;
+    -fx-max-width: Infinity;
+
+    -fx-min-height: 28px;
+    -fx-pref-height: 30px;
+    -fx-max-height: 36px;
+}
+
+.button.btn-modo:hover {
+    -fx-background-color: #ffe16b;
+}
+
+.button.btn-modo:pressed {
+    -fx-background-color: #c5a332;
+}
+
+
+
+
+.titulo-cientifico {
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f4c430;
+}
+
+.button.cientifico {
+    -fx-background-color: #1b3659;
+    -fx-text-fill: #f4c430;
+    -fx-border-color: #34567f;
+
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+
+    -fx-min-width: 45px;
+    -fx-pref-width: 72px;
+    -fx-max-width: Infinity;
+
+    -fx-min-height: 28px;
+    -fx-pref-height: 32px;
+    -fx-max-height: Infinity;
+}
+
+.button.cientifico:hover {
+    -fx-background-color: #34567f;
+    -fx-border-color: #f4c430;
+}
+
+.button.cientifico:pressed {
+    -fx-background-color: #f4c430;
+    -fx-text-fill: #101e35;
+}
+
+
+
+
+.rodape {
+    -fx-font-size: 9px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #c1cddd;
+}
+
+.creditos {
+    -fx-font-size: 9px;
+    -fx-text-fill: #8496b0;
+}

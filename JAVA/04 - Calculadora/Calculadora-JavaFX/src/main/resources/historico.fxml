@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="br.com.calculadora.HistoricoController"
+      alignment="CENTER"
+      spacing="15"
+      prefWidth="460"
+      prefHeight="500"
+      styleClass="painel-historico">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+
+    <VBox alignment="CENTER" spacing="5">
+
+        <Label text="HISTÓRICO"
+               styleClass="titulo-historico"/>
+
+        <Label text="REGISTRO DE OPERAÇÕES"
+               styleClass="subtitulo"/>
+
+    </VBox>
+
+
+    <ListView fx:id="listaHistorico"
+              VBox.vgrow="ALWAYS"
+              styleClass="lista-historico">
+
+        <placeholder>
+            <Label text="Nenhuma operação registrada."/>
+        </placeholder>
+
+    </ListView>
+
+
+    <HBox alignment="CENTER" spacing="10">
+
+        <Button text="EXPORTAR PDF"
+        onAction="#exportarPDF"
+        styleClass="exportar"/>
+
+        <Button text="COPIAR"
+                onAction="#copiar"
+                styleClass="copiar"/>
+
+    </HBox>
+
+    <Button text="LIMPAR HISTÓRICO"
+            onAction="#limparHistorico"
+            maxWidth="Infinity"
+            styleClass="excluir"/>
+
+
+    <VBox alignment="CENTER" spacing="4">
+
+        <Label text="SEGURANÇA • PRECISÃO • TECNOLOGIA"
+               styleClass="rodape"/>
+
+        <Label text="Desenvolvido por Robson Almeida"
+               styleClass="creditos"/>
+
+    </VBox>
+
+</VBox>
