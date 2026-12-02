@@ -1,0 +1,19 @@
+# Arquivos compilados do Java
+*.class
+
+# Pastas de compilacao
+bin/
+out/
+build/
+target/
+
+# Configuracoes de editores
+.vscode/
+.idea/
+*.iml
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+*.docx
